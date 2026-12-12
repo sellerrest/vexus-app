@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:22:43.572580+00:00",
+  "generated_at": "2026-12-12T21:11:38.588992+00:00",
   "generator": "Vite static build; managed assets synchronized from dist",
   "files": [
     {
@@ -8,39 +8,39 @@
       "sha256": "6014e3937163f53274427b4eef1773034b721a0ac987bc8a8ec5663a69332d09"
     },
     {
-      "path": "assets/AccountSecurity-Dim1__40-p250-85e5bdfa-paydirect-201b7ab8-reserve-2fae02d7.js",
-      "bytes": 9292,
-      "sha256": "84c6867d83d7e3c48bacd78c663e0255ebd6ac4b2caabc41421e5e2af066dadf"
+      "path": "assets/AccountSecurity-Dim1__40-p250-85e5bdfa-paydirect-201b7ab8-reserve-2fae02d7-sorrypromo-84c6867d.js",
+      "bytes": 9372,
+      "sha256": "f5d5fc81e21c3c26a29459be2e84bb368f58fec74c36c43c6b07688ede29cff9"
     },
     {
-      "path": "assets/AdminAccessPage-CmLZO86V-p250-c78a415e-paydirect-fc272f0f-reserve-1fb6f350.js",
-      "bytes": 4403,
-      "sha256": "7fd2ff974674ffc69c5f55855e5efea41f7453f86ef0496ed45ad9651a50af54"
+      "path": "assets/AdminAccessPage-CmLZO86V-p250-c78a415e-paydirect-fc272f0f-reserve-1fb6f350-sorrypromo-7fd2ff97.js",
+      "bytes": 4503,
+      "sha256": "b0b071b3cfc1425cf31aaf70b92abeb021c284197b4713b3cdb9fd7692797126"
     },
     {
-      "path": "assets/AdminHostsPage-DTKq1MB4-p250-52fc867c-paydirect-740ab0bc-reserve-9529c04b.js",
-      "bytes": 7079,
-      "sha256": "e4df569563e6b9e905dda581af03b07e68cef65fd8e8a1ca4bda98ec91c55a6f"
+      "path": "assets/AdminHostsPage-DTKq1MB4-p250-52fc867c-paydirect-740ab0bc-reserve-9529c04b-sorrypromo-e4df5695.js",
+      "bytes": 7199,
+      "sha256": "be21bbe248f7d8d364b356dad1c1c17397cfee6ded4dc26e3037dafe6e37c8b2"
     },
     {
-      "path": "assets/AdminMenuPage-CPbJ0TqL-p250-7f3f2d88-paydirect-6f4200fd-reserve-734706e4.js",
-      "bytes": 1609,
-      "sha256": "037da683ce4512f38bd9a069d9e8757b0f82104e5e28b2193c051de969ba0109"
+      "path": "assets/AdminMenuPage-CPbJ0TqL-p250-7f3f2d88-paydirect-6f4200fd-reserve-734706e4-sorrypromo-037da683.js",
+      "bytes": 1689,
+      "sha256": "e708ac9a45772f2eaccab326b9674ceb904ea0cea971352165a7523dac0638c4"
     },
     {
-      "path": "assets/AdminTariffsPage-DDc2JDVS-p250-6aac4d4d-paydirect-1e1cd236-reserve-47bc10fe.js",
-      "bytes": 3579,
-      "sha256": "2152646527c263db999a06cd6799e1a6dc50468dbf0e667860043b55dc856712"
+      "path": "assets/AdminTariffsPage-DDc2JDVS-p250-6aac4d4d-paydirect-1e1cd236-reserve-47bc10fe-sorrypromo-21526465.js",
+      "bytes": 3679,
+      "sha256": "e908b6339ae0bd2e619f6bc54f484821becb0245d71d273de3560cbafd7c5666"
     },
     {
-      "path": "assets/BalanceTopup-BVu36j0h-p250-9ac26741-paydirect-fd64a219-reserve-466f7c22.js",
-      "bytes": 7113,
-      "sha256": "9c0e7a589839edc51a57972355aa6e6039ecad72000e720933747314a408668c"
+      "path": "assets/BalanceTopup-BVu36j0h-p250-9ac26741-paydirect-fd64a219-reserve-466f7c22-sorrypromo-9c0e7a58.js",
+      "bytes": 7273,
+      "sha256": "f6c740922841125bfb706e7aa2c1e7b07561c7f973acdea50ddcf5789148ccd7"
     },
     {
-      "path": "assets/BarChart-B87_2oDI-p250-e89147b9-paydirect-719e57fc-reserve-d1a13456.js",
-      "bytes": 371988,
-      "sha256": "cd3054fa8bffabc427d3dd0cdf717fc2c17a31d8c6b0fdd5f32a096096d8e43a"
+      "path": "assets/BarChart-B87_2oDI-p250-e89147b9-paydirect-719e57fc-reserve-d1a13456-sorrypromo-cd3054fa.js",
+      "bytes": 372008,
+      "sha256": "d8f7eb111783569a9abf38e741b4f880dfb7aa774c17b2c1c95507e7de83df6a"
     },
     {
       "path": "assets/ConsumptionChart-5N7rCeaw.css",
@@ -48,14 +48,14 @@
       "sha256": "5b0cb8e007f259e7375fc7759c079ef46420f0b04b2206b63e636d92ef8c8253"
     },
     {
-      "path": "assets/ConsumptionChart-BOQR5TN_-p250-c990d3ef-paydirect-579b48c0-reserve-b7e9d14c.js",
-      "bytes": 19721,
-      "sha256": "685ebdcb2473e65862899c2bb67280029991f107547a7d8acc554e3447f98038"
+      "path": "assets/ConsumptionChart-BOQR5TN_-p250-c990d3ef-paydirect-579b48c0-reserve-b7e9d14c-sorrypromo-685ebdcb.js",
+      "bytes": 19821,
+      "sha256": "11d042a024beb5b7bb3dcab0478e6a6b1733150fa6eba856bb4df889b7af631c"
     },
     {
-      "path": "assets/Dashboard-Uv-Ust8g-p250-2aca0a54-paydirect-1d24daef-reserve-b27757e9.js",
-      "bytes": 108124,
-      "sha256": "fda05063f6a94b1e0a2ba7aaa7626578b7690cfa720303d353b5a0f4db8226e9"
+      "path": "assets/Dashboard-Uv-Ust8g-p250-2aca0a54-paydirect-1d24daef-reserve-b27757e9-sorrypromo-fda05063.js",
+      "bytes": 109244,
+      "sha256": "042da44fcb23bb9d8819a1cbcd83fda46b468f562c07df7ff8c1089388bb98ba"
     },
     {
       "path": "assets/Dashboard-fzFbKz03.css",
@@ -63,19 +63,19 @@
       "sha256": "659f253ed90d67bbcd698531ea002982eac9553b6635e88000186458eebf6c4b"
     },
     {
-      "path": "assets/DevicesSection-BP_R61Q7-p250-b814c6a4-paydirect-158d1ff0-reserve-5b4c6456.js",
-      "bytes": 27752,
-      "sha256": "f6142be8ad0c061320d156833cf02e9a24888aac9fb86d0a3bd5515b2a45d9a8"
+      "path": "assets/DevicesSection-BP_R61Q7-p250-b814c6a4-paydirect-158d1ff0-reserve-5b4c6456-sorrypromo-f6142be8.js",
+      "bytes": 27912,
+      "sha256": "3e6f044cc6a84a8f2d0a10013cdde7a30d6026ab4666fbbefd9233e63273e83d"
     },
     {
-      "path": "assets/EventPage-BktWG_yK-p250-5fac7246-paydirect-4b474d5b-reserve-60484357.js",
-      "bytes": 19262,
-      "sha256": "ab74aed8838b25091fbf44b4742b028d20df5c02b11f62951d2ddf38fac72100"
+      "path": "assets/EventPage-BktWG_yK-p250-5fac7246-paydirect-4b474d5b-reserve-60484357-sorrypromo-ab74aed8.js",
+      "bytes": 19322,
+      "sha256": "bcb7186df940e9278894f3db0c4a28e6f52775d968ddf198d6a115ba407a2f37"
     },
     {
-      "path": "assets/FreeVpnPage-DYi0If4U-p250-be50ebeb-paydirect-5e9f8f71-reserve-0da56201.js",
-      "bytes": 4380,
-      "sha256": "51c71af7089097c81da61c231e63b62b39eca5b9b39d90e8cf3d64b7c6829097"
+      "path": "assets/FreeVpnPage-DYi0If4U-p250-be50ebeb-paydirect-5e9f8f71-reserve-0da56201-sorrypromo-51c71af7.js",
+      "bytes": 4480,
+      "sha256": "63a7f762504fcb2ad69121dc4f8d6e6aef13ce555dfad345a3f6a0fcf675c903"
     },
     {
       "path": "assets/HistoryPage-CB4aCsAv.css",
@@ -83,24 +83,24 @@
       "sha256": "169417d5da603f8e07cdefb373492987e1ae05b65953876b8f48f756d551e1dd"
     },
     {
-      "path": "assets/HistoryPage-CqopD1uS-p250-6164e2a5-paydirect-d2ff768a-reserve-c6f9cb41.js",
-      "bytes": 6692,
-      "sha256": "35174592408147dcd8fff4a63a88925b02a59e710cf20417fe3837783b216fe6"
+      "path": "assets/HistoryPage-CqopD1uS-p250-6164e2a5-paydirect-d2ff768a-reserve-c6f9cb41-sorrypromo-35174592.js",
+      "bytes": 6792,
+      "sha256": "58b65c999f4c986e2010be2af8384d1216e897cc478c08b39edffa6452601d70"
     },
     {
-      "path": "assets/LoginPage-DalOqzNw-p250-2d412681-paydirect-f06fe26c-reserve-75f22434.js",
-      "bytes": 10387,
-      "sha256": "9693c1c9406595b8a8ad19cf9d02ce1ebb8acb033971a71004e244a64e5984ce"
+      "path": "assets/LoginPage-DalOqzNw-p250-2d412681-paydirect-f06fe26c-reserve-75f22434-sorrypromo-9693c1c9.js",
+      "bytes": 10467,
+      "sha256": "e9ed6fd30ba90f9b09d776bb41232bd41f131c39c4c70e6b220e67445fc2896a"
     },
     {
-      "path": "assets/OnlineStatsPage-PfiUbeIm-p250-094dcd7c-paydirect-a084d6a6-reserve-0fc4c668.js",
-      "bytes": 2323,
-      "sha256": "77e9128064de7cb1c5de5c72a3df6b8b6db1a796ba561380e33f39346a23faac"
+      "path": "assets/OnlineStatsPage-PfiUbeIm-p250-094dcd7c-paydirect-a084d6a6-reserve-0fc4c668-sorrypromo-77e91280.js",
+      "bytes": 2383,
+      "sha256": "b458852ff3db507e2b05e06fb8180fdc9e125ff8c2f3d6b4d4aead7372105c60"
     },
     {
-      "path": "assets/ProjectStats-DLfe-uGA-p250-6c818bb8-paydirect-1495240f-reserve-7146480c.js",
-      "bytes": 12270,
-      "sha256": "244886c86b859d655be903b61dc1fcbab26604ad638b70099038f43db53c56d3"
+      "path": "assets/ProjectStats-DLfe-uGA-p250-6c818bb8-paydirect-1495240f-reserve-7146480c-sorrypromo-244886c8.js",
+      "bytes": 12350,
+      "sha256": "8a4a14f08b10f9cb16d111055a48bfb964f11bf202fb395768a8457436c5b4b1"
     },
     {
       "path": "assets/ProjectStats-MxxpH2QU.css",
@@ -108,34 +108,34 @@
       "sha256": "e51aef3cfc5958ed085e744a0e558aa483fbfe4df1b43e19b92bafcdcddb4c8a"
     },
     {
-      "path": "assets/PromoCodeSection-D4bYS_51-p250-dcd8f099-paydirect-309b03ad-reserve-3d2d873c.js",
-      "bytes": 4350,
-      "sha256": "0c79d79175e7d430c64b0da8710ff8ae7f2bf85531de953dba8bbd37cd884b55"
+      "path": "assets/PromoCodeSection-D4bYS_51-p250-dcd8f099-paydirect-309b03ad-reserve-3d2d873c-sorrypromo-f345171a.js",
+      "bytes": 5632,
+      "sha256": "3ec35b61078477a96829406f2f56737f88ced3d22b867dd65ed7e5fb9b37d611"
     },
     {
-      "path": "assets/ReferralSection-BX5lK_cg-p250-fbb3ad9f-paydirect-235b88a5-reserve-2d1d8ecc.js",
-      "bytes": 4778,
-      "sha256": "b7143a06ec1852e077febaf2877288261948af86f828c3e3d74faa013e2f5701"
+      "path": "assets/ReferralSection-BX5lK_cg-p250-fbb3ad9f-paydirect-235b88a5-reserve-2d1d8ecc-sorrypromo-b7143a06.js",
+      "bytes": 4838,
+      "sha256": "25d648f8d19ac9f0bd9bf157d1d351bb12333a3e9680ac823ee556698ccf6fe0"
     },
     {
-      "path": "assets/ServersPage-CEn4Ncm_-p250-8123fc43-paydirect-c075cb70-reserve-d47d964e.js",
-      "bytes": 5621,
-      "sha256": "2d7943f40f39a5cdc935368a7ea88b1b37f000c7f8fc9e904bf39cc9b1084bb7"
+      "path": "assets/ServersPage-CEn4Ncm_-p250-8123fc43-paydirect-c075cb70-reserve-d47d964e-sorrypromo-2d7943f4.js",
+      "bytes": 5701,
+      "sha256": "e52390586b655043ce1938e37cb23091f09a4ace548a64ff6d231dbb96c2edfd"
     },
     {
-      "path": "assets/chevron-left-PEH--VD--p250-c2cbc6ea-paydirect-cb787ed8-reserve-d7793331.js",
-      "bytes": 348,
-      "sha256": "fe747c466f3b756aa799f5c8a22796a54c778265e7822637e5829287dbd8b940"
+      "path": "assets/chevron-left-PEH--VD--p250-c2cbc6ea-paydirect-cb787ed8-reserve-d7793331-sorrypromo-fe747c46.js",
+      "bytes": 368,
+      "sha256": "72f91b448a62b4f140f21139b9b3a95b82cca9db74d42421266dad43a6ab32c1"
     },
     {
-      "path": "assets/eye-off-CPMLsB-6-p250-ff5675f7-paydirect-6623e9c9-reserve-378b8d8d.js",
-      "bytes": 648,
-      "sha256": "e713abbae5c90ce3d4c0b5ca0a209ea709876a2b390664a09fa2d425367f2d2f"
+      "path": "assets/eye-off-CPMLsB-6-p250-ff5675f7-paydirect-6623e9c9-reserve-378b8d8d-sorrypromo-e713abba.js",
+      "bytes": 668,
+      "sha256": "e9af54c96fb86becf045475df9fb9bddc40c6fd5e5d28141b545ea55d8b55325"
     },
     {
-      "path": "assets/index-BEWFCpc9-p250-eb6de7db-paydirect-ad5ccf06-reserve-d28bb355.js",
-      "bytes": 202485,
-      "sha256": "8ece64ded8c16070271555de701c1a5813268f276da3205ef83009fd22fda612"
+      "path": "assets/index-BEWFCpc9-p250-eb6de7db-paydirect-ad5ccf06-reserve-d28bb355-sorrypromo-8ece64de.js",
+      "bytes": 202625,
+      "sha256": "4327d726808affc67e95216ef8a42cef30dc3c81b78a123d9cf80e5239646ad6"
     },
     {
       "path": "assets/index-D4tsHb5p.css",
@@ -143,9 +143,9 @@
       "sha256": "e4e5aaf584b6a347843fdf1e73f4c629d3dbfcd09fcb5e787c8a951730823e6c"
     },
     {
-      "path": "assets/info-DyDgL6VY-p250-ca17486c-paydirect-638bcdfa-reserve-eb03ef35.js",
-      "bytes": 417,
-      "sha256": "5282c2b03c612388699bff8344c2aac394c897eb36236874678b63e802037e21"
+      "path": "assets/info-DyDgL6VY-p250-ca17486c-paydirect-638bcdfa-reserve-eb03ef35-sorrypromo-5282c2b0.js",
+      "bytes": 437,
+      "sha256": "95f1cae373dafbfca4a1f00e3a7c89cda34c6f90a6cdf2db1356de97c79ce4ea"
     },
     {
       "path": "assets/inter-cyrillic-DqGufNeO.woff2",
@@ -158,14 +158,14 @@
       "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
     },
     {
-      "path": "assets/key-round-00kIwxGj-p250-5685a470-paydirect-f6308718-reserve-4f176611.js",
-      "bytes": 568,
-      "sha256": "8ec6a5d9c5e7ab722cf59eb11d59912d9bac6fadd28960f2ba1b32ee3753c39c"
+      "path": "assets/key-round-00kIwxGj-p250-5685a470-paydirect-f6308718-reserve-4f176611-sorrypromo-8ec6a5d9.js",
+      "bytes": 588,
+      "sha256": "093c6dc60e26a99576f0e2dbccae5df2eaa5db9013c22df7f78311cc69c88e6e"
     },
     {
-      "path": "assets/loader-D3-XWaw2-p250-9211953c-paydirect-b222e7d9-reserve-ff39618b.js",
-      "bytes": 629,
-      "sha256": "74b9b0f52948a2b3a3a2577a2ebb7d3340ccd1446ff29a027d04bf670fcbc6ca"
+      "path": "assets/loader-D3-XWaw2-p250-9211953c-paydirect-b222e7d9-reserve-ff39618b-sorrypromo-74b9b0f5.js",
+      "bytes": 649,
+      "sha256": "b8ef192e431f7323dabdd7a2ac3a878b5ede4595a4860c5c25930bc630093ab3"
     },
     {
       "path": "assets/podarok_192-BppgofmQ.png",
@@ -198,9 +198,9 @@
       "sha256": "b666853a32d981c052cf93b49c57c763a2841b22f7da4cb88b467355f0ba17cc"
     },
     {
-      "path": "assets/refresh-cw-CFogZTKX-p250-bea591c6-paydirect-36946e68-reserve-641d31af.js",
-      "bytes": 539,
-      "sha256": "2854c7eab91d1588ad2155711b50c5485233734500b4a9ffc84ddb3954cd9589"
+      "path": "assets/refresh-cw-CFogZTKX-p250-bea591c6-paydirect-36946e68-reserve-641d31af-sorrypromo-2854c7ea.js",
+      "bytes": 559,
+      "sha256": "4c49fe44f41a820ecd8b470095a23bd6c217dc70c4f06ab3d7d40e4a0d69c176"
     },
     {
       "path": "assets/ruletka_192-CQvr6G21.webp",
@@ -233,24 +233,24 @@
       "sha256": "1439f6cfadd8f24f69af1d522fad221afb69d25fc86f8bda5fa5ecdfdde54aa1"
     },
     {
-      "path": "assets/save-2-CR33PE-p250-8a4e682b-paydirect-c5490f39-reserve-a8c4f7cd.js",
-      "bytes": 545,
-      "sha256": "d6677d35b4e742d6af46fba1f998075468abc5fb7cc7e0d7903e0a8329b1898f"
+      "path": "assets/save-2-CR33PE-p250-8a4e682b-paydirect-c5490f39-reserve-a8c4f7cd-sorrypromo-d6677d35.js",
+      "bytes": 565,
+      "sha256": "efe2a48fa0fb0401d93291239764700d751b21242a55f9b870ba1fa016f64f5b"
     },
     {
-      "path": "assets/search-Dh606VOl-p250-19287b99-paydirect-37198953-reserve-ef3523ee.js",
-      "bytes": 387,
-      "sha256": "0dca805aa0f988a06e6e8cc0b542e44681d14e777a491436210a2cf1a258e9d0"
+      "path": "assets/search-Dh606VOl-p250-19287b99-paydirect-37198953-reserve-ef3523ee-sorrypromo-0dca805a.js",
+      "bytes": 407,
+      "sha256": "d26313ad34632b6d7840c94295e742ca6486757cefc2c3dc20716476d2f5401d"
     },
     {
-      "path": "assets/send-FhP_BDHm-p250-51a6f5c4-paydirect-1e54623b-reserve-aee11015.js",
-      "bytes": 508,
-      "sha256": "afefba88e982af388d9bfdfa967840056cd99614df4ffe35a64de155c5d2877e"
+      "path": "assets/send-FhP_BDHm-p250-51a6f5c4-paydirect-1e54623b-reserve-aee11015-sorrypromo-afefba88.js",
+      "bytes": 528,
+      "sha256": "e017cc4b2f88d9688f4d3fb065574698541f78e7d0bdb08995909a6764a1792f"
     },
     {
-      "path": "assets/trash-2-DuXhdxNr-p250-4c1dceb7-paydirect-18e1243e-reserve-7c114f2c.js",
-      "bytes": 546,
-      "sha256": "bcd411edfb632f2768950e418b241c417f47c181bb7234516e1785ddb4ffc95c"
+      "path": "assets/trash-2-DuXhdxNr-p250-4c1dceb7-paydirect-18e1243e-reserve-7c114f2c-sorrypromo-bcd411ed.js",
+      "bytes": 566,
+      "sha256": "4709f3e90ec677bb684451ca90aa02ba4f7820bbdf3271b8f4817458e319783d"
     },
     {
       "path": "assets/unbounded-cyrillic-C627f1f8.woff2",
@@ -263,9 +263,9 @@
       "sha256": "22f9b928aa3928a896340422b54d690fbb5875c30eae4c106f029c61f2289fd6"
     },
     {
-      "path": "assets/x-CpJc3-2f-p250-19d82355-paydirect-13fb9cb3-reserve-de1bf472.js",
-      "bytes": 3719,
-      "sha256": "82c2bbedf70ffc07eb75a0fb9f30f8e9b5a765b28118bad8942af5939ce31477"
+      "path": "assets/x-CpJc3-2f-p250-19d82355-paydirect-13fb9cb3-reserve-de1bf472-sorrypromo-82c2bbed.js",
+      "bytes": 3739,
+      "sha256": "69c41ec1205d295bed086aa4db36fc1e7ad339ba6a4abc693fc346d677702e9b"
     },
     {
       "path": "favicon.svg",
@@ -564,8 +564,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 1543,
-      "sha256": "3dd4f0477ba89c0e7c903bf344ba617dd8de2579098907adfcb71160c4b3fee7"
+      "bytes": 1563,
+      "sha256": "c8d26e6bd951e9c8c648538480c278b8c64ee25eebe657a78025d8d06c87fa03"
     },
     {
       "path": "licenses/payment-icon-sources.json",
@@ -599,58 +599,58 @@
     }
   ],
   "asset_files": [
-    "assets/AccountSecurity-Dim1__40-p250-85e5bdfa-paydirect-201b7ab8-reserve-2fae02d7.js",
-    "assets/AdminAccessPage-CmLZO86V-p250-c78a415e-paydirect-fc272f0f-reserve-1fb6f350.js",
-    "assets/AdminHostsPage-DTKq1MB4-p250-52fc867c-paydirect-740ab0bc-reserve-9529c04b.js",
-    "assets/AdminMenuPage-CPbJ0TqL-p250-7f3f2d88-paydirect-6f4200fd-reserve-734706e4.js",
-    "assets/AdminTariffsPage-DDc2JDVS-p250-6aac4d4d-paydirect-1e1cd236-reserve-47bc10fe.js",
-    "assets/BalanceTopup-BVu36j0h-p250-9ac26741-paydirect-fd64a219-reserve-466f7c22.js",
-    "assets/BarChart-B87_2oDI-p250-e89147b9-paydirect-719e57fc-reserve-d1a13456.js",
+    "assets/AccountSecurity-Dim1__40-p250-85e5bdfa-paydirect-201b7ab8-reserve-2fae02d7-sorrypromo-84c6867d.js",
+    "assets/AdminAccessPage-CmLZO86V-p250-c78a415e-paydirect-fc272f0f-reserve-1fb6f350-sorrypromo-7fd2ff97.js",
+    "assets/AdminHostsPage-DTKq1MB4-p250-52fc867c-paydirect-740ab0bc-reserve-9529c04b-sorrypromo-e4df5695.js",
+    "assets/AdminMenuPage-CPbJ0TqL-p250-7f3f2d88-paydirect-6f4200fd-reserve-734706e4-sorrypromo-037da683.js",
+    "assets/AdminTariffsPage-DDc2JDVS-p250-6aac4d4d-paydirect-1e1cd236-reserve-47bc10fe-sorrypromo-21526465.js",
+    "assets/BalanceTopup-BVu36j0h-p250-9ac26741-paydirect-fd64a219-reserve-466f7c22-sorrypromo-9c0e7a58.js",
+    "assets/BarChart-B87_2oDI-p250-e89147b9-paydirect-719e57fc-reserve-d1a13456-sorrypromo-cd3054fa.js",
     "assets/ConsumptionChart-5N7rCeaw.css",
-    "assets/ConsumptionChart-BOQR5TN_-p250-c990d3ef-paydirect-579b48c0-reserve-b7e9d14c.js",
-    "assets/Dashboard-Uv-Ust8g-p250-2aca0a54-paydirect-1d24daef-reserve-b27757e9.js",
+    "assets/ConsumptionChart-BOQR5TN_-p250-c990d3ef-paydirect-579b48c0-reserve-b7e9d14c-sorrypromo-685ebdcb.js",
+    "assets/Dashboard-Uv-Ust8g-p250-2aca0a54-paydirect-1d24daef-reserve-b27757e9-sorrypromo-fda05063.js",
     "assets/Dashboard-fzFbKz03.css",
-    "assets/DevicesSection-BP_R61Q7-p250-b814c6a4-paydirect-158d1ff0-reserve-5b4c6456.js",
-    "assets/EventPage-BktWG_yK-p250-5fac7246-paydirect-4b474d5b-reserve-60484357.js",
-    "assets/FreeVpnPage-DYi0If4U-p250-be50ebeb-paydirect-5e9f8f71-reserve-0da56201.js",
+    "assets/DevicesSection-BP_R61Q7-p250-b814c6a4-paydirect-158d1ff0-reserve-5b4c6456-sorrypromo-f6142be8.js",
+    "assets/EventPage-BktWG_yK-p250-5fac7246-paydirect-4b474d5b-reserve-60484357-sorrypromo-ab74aed8.js",
+    "assets/FreeVpnPage-DYi0If4U-p250-be50ebeb-paydirect-5e9f8f71-reserve-0da56201-sorrypromo-51c71af7.js",
     "assets/HistoryPage-CB4aCsAv.css",
-    "assets/HistoryPage-CqopD1uS-p250-6164e2a5-paydirect-d2ff768a-reserve-c6f9cb41.js",
-    "assets/LoginPage-DalOqzNw-p250-2d412681-paydirect-f06fe26c-reserve-75f22434.js",
-    "assets/OnlineStatsPage-PfiUbeIm-p250-094dcd7c-paydirect-a084d6a6-reserve-0fc4c668.js",
-    "assets/ProjectStats-DLfe-uGA-p250-6c818bb8-paydirect-1495240f-reserve-7146480c.js",
+    "assets/HistoryPage-CqopD1uS-p250-6164e2a5-paydirect-d2ff768a-reserve-c6f9cb41-sorrypromo-35174592.js",
+    "assets/LoginPage-DalOqzNw-p250-2d412681-paydirect-f06fe26c-reserve-75f22434-sorrypromo-9693c1c9.js",
+    "assets/OnlineStatsPage-PfiUbeIm-p250-094dcd7c-paydirect-a084d6a6-reserve-0fc4c668-sorrypromo-77e91280.js",
+    "assets/ProjectStats-DLfe-uGA-p250-6c818bb8-paydirect-1495240f-reserve-7146480c-sorrypromo-244886c8.js",
     "assets/ProjectStats-MxxpH2QU.css",
-    "assets/PromoCodeSection-D4bYS_51-p250-dcd8f099-paydirect-309b03ad-reserve-3d2d873c.js",
-    "assets/ReferralSection-BX5lK_cg-p250-fbb3ad9f-paydirect-235b88a5-reserve-2d1d8ecc.js",
-    "assets/ServersPage-CEn4Ncm_-p250-8123fc43-paydirect-c075cb70-reserve-d47d964e.js",
-    "assets/chevron-left-PEH--VD--p250-c2cbc6ea-paydirect-cb787ed8-reserve-d7793331.js",
-    "assets/eye-off-CPMLsB-6-p250-ff5675f7-paydirect-6623e9c9-reserve-378b8d8d.js",
-    "assets/index-BEWFCpc9-p250-eb6de7db-paydirect-ad5ccf06-reserve-d28bb355.js",
+    "assets/PromoCodeSection-D4bYS_51-p250-dcd8f099-paydirect-309b03ad-reserve-3d2d873c-sorrypromo-f345171a.js",
+    "assets/ReferralSection-BX5lK_cg-p250-fbb3ad9f-paydirect-235b88a5-reserve-2d1d8ecc-sorrypromo-b7143a06.js",
+    "assets/ServersPage-CEn4Ncm_-p250-8123fc43-paydirect-c075cb70-reserve-d47d964e-sorrypromo-2d7943f4.js",
+    "assets/chevron-left-PEH--VD--p250-c2cbc6ea-paydirect-cb787ed8-reserve-d7793331-sorrypromo-fe747c46.js",
+    "assets/eye-off-CPMLsB-6-p250-ff5675f7-paydirect-6623e9c9-reserve-378b8d8d-sorrypromo-e713abba.js",
+    "assets/index-BEWFCpc9-p250-eb6de7db-paydirect-ad5ccf06-reserve-d28bb355-sorrypromo-8ece64de.js",
     "assets/index-D4tsHb5p.css",
-    "assets/info-DyDgL6VY-p250-ca17486c-paydirect-638bcdfa-reserve-eb03ef35.js",
+    "assets/info-DyDgL6VY-p250-ca17486c-paydirect-638bcdfa-reserve-eb03ef35-sorrypromo-5282c2b0.js",
     "assets/inter-cyrillic-DqGufNeO.woff2",
     "assets/inter-latin-Dx4kXJAl.woff2",
-    "assets/key-round-00kIwxGj-p250-5685a470-paydirect-f6308718-reserve-4f176611.js",
-    "assets/loader-D3-XWaw2-p250-9211953c-paydirect-b222e7d9-reserve-ff39618b.js",
+    "assets/key-round-00kIwxGj-p250-5685a470-paydirect-f6308718-reserve-4f176611-sorrypromo-8ec6a5d9.js",
+    "assets/loader-D3-XWaw2-p250-9211953c-paydirect-b222e7d9-reserve-ff39618b-sorrypromo-74b9b0f5.js",
     "assets/podarok_192-BppgofmQ.png",
     "assets/podarok_192-i0fbBQyX.webp",
     "assets/podarok_loop_192-DKS6CqN1.webp",
     "assets/podarok_loop_192-WVOdIt99.png",
     "assets/podarok_open_192-Cvh9xxGo.webp",
     "assets/podarok_open_192-WmO6T_5G.png",
-    "assets/refresh-cw-CFogZTKX-p250-bea591c6-paydirect-36946e68-reserve-641d31af.js",
+    "assets/refresh-cw-CFogZTKX-p250-bea591c6-paydirect-36946e68-reserve-641d31af-sorrypromo-2854c7ea.js",
     "assets/ruletka_192-CQvr6G21.webp",
     "assets/ruletka_192-zgtYaKGo.png",
     "assets/ruletka_loop_192-DW24DQtM.webp",
     "assets/ruletka_loop_192-DzBO63wU.png",
     "assets/ruletka_spin_192-8dqdpSZ9.png",
     "assets/ruletka_spin_192-BBtDeVvN.webp",
-    "assets/save-2-CR33PE-p250-8a4e682b-paydirect-c5490f39-reserve-a8c4f7cd.js",
-    "assets/search-Dh606VOl-p250-19287b99-paydirect-37198953-reserve-ef3523ee.js",
-    "assets/send-FhP_BDHm-p250-51a6f5c4-paydirect-1e54623b-reserve-aee11015.js",
-    "assets/trash-2-DuXhdxNr-p250-4c1dceb7-paydirect-18e1243e-reserve-7c114f2c.js",
+    "assets/save-2-CR33PE-p250-8a4e682b-paydirect-c5490f39-reserve-a8c4f7cd-sorrypromo-d6677d35.js",
+    "assets/search-Dh606VOl-p250-19287b99-paydirect-37198953-reserve-ef3523ee-sorrypromo-0dca805a.js",
+    "assets/send-FhP_BDHm-p250-51a6f5c4-paydirect-1e54623b-reserve-aee11015-sorrypromo-afefba88.js",
+    "assets/trash-2-DuXhdxNr-p250-4c1dceb7-paydirect-18e1243e-reserve-7c114f2c-sorrypromo-bcd411ed.js",
     "assets/unbounded-cyrillic-C627f1f8.woff2",
     "assets/unbounded-latin-D5afBTBx.woff2",
-    "assets/x-CpJc3-2f-p250-19d82355-paydirect-13fb9cb3-reserve-de1bf472.js"
+    "assets/x-CpJc3-2f-p250-19d82355-paydirect-13fb9cb3-reserve-de1bf472-sorrypromo-82c2bbed.js"
   ],
   "publication_files": [
     ".gitattributes",
